@@ -3,6 +3,8 @@
 โปรเจกต์นี้เป็นระบบแชทบอทสำหรับให้คำปรึกษาด้านกฎหมายอาญา  
 โดยแบ่งสถาปัตยกรรมออกเป็น Frontend และ Backend อย่างชัดเจน
 
+Demo : https://www.youtube.com/watch?v=sXD9NtJlHSs
+
 Frontend พัฒนาด้วย **React (Vite)**  
 Backend พัฒนาด้วย **FastAPI** พร้อมรองรับ **WebSocket** และใช้ **LangGraph** ในการควบคุมลำดับการทำงานของ Agent
 
